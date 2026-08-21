@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction</title>
+</head>
+<style>
+    html{
+        background-color: rgb(20,20,20);
+        color:white;
+        margin: 3%
+    }
+    h1{
+        font-size:5vw;
+    }
+    * {
+        font-family: 'Courier New', Courier, monospace;
+    }
+    .container{
+        display:flex;
+        gap: 20px;
+    }
+    .question {
+        background-color: rgb(100,30,30);
+        width:10vw;
+        flex: 1;
+        height:5vh;
+        padding:1%;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+    }
+    #answer1 {
+        margin-top: 3vh;
+        background-color: rgb(30,50,50);
+        padding: 1%;
+    }
+    #answer2 {
+        margin-top: 3vh;
+        background-color: rgb(50,50,30);
+        padding: 1%;
+    }
+    .hidden {
+        display: none;
+    }
+    .active {
+        display: flex;
+    }
+    p{
+        margin:0;
+        padding:0;
+        opacity:0;  
+    }
+    img{
+        width: 40vw;
+        margin-left: 25vw;
+        transform: translateY(-10vh);
+    }
+    .about{
+        font-size:2vw;
+    }
+    .picture{
+        width: auto;
+    }
+    .hidden1{
+        opacity: 0;
+    }
+</style>
+<body>
+    <h1>Hi! I'm Andrei!</h1>
+    <div class="container">
+        <div class="about">
+            <h2>About me:</h2>
+            <ul>
+                <li><strong>First Year BS ECE</strong></li>
+                <li>From Las Piñas City</li>
+                <li><strong>Interests:</strong> Gaming, Geography, Aviation</li>
+                <li class="hidden1"></li>
+                <li class="hidden1"></li>
+                <li class="hidden1"></li>
+                <li>Scroll down for QnA!</li>
+            </ul>
+        </div>
+        <div class="picture">
+            <img src="picture.jpeg">
+        </div>
+    </div>
+    <div class="container">
+        <div class="question" id="q1">
+            Why did I choose Camping for Wellness?
+            <p>.</p>
+            <div id="answer1" class="hidden">
+                I chose camping for wellness as I want to learn different survival skills that not only help when in camp outs, but also in other real-life scenarios. Additionally, I was motivated by my positive experience camping with my classmates in the 10th grade. Additionally, even as a self-proclaimed "city boy", I still want to appreciate and experience the nature around me from time to time.
+            </div>
+        </div>
+        <div class="question" id="q2">
+            How would you encourage others to partake in wellness activities, aside from camping?
+            <div id="answer2" class="hidden">
+                Other wellness activities that I can encourage others to do is going to the gym. It is really nice to see the progress you do when you go up on weights when doing certain workouts, and also see the improvements on your body, whether physically or mentally. Having something tangible to measure your progress is one of the best things to do to become consistent on any hobby/activity.
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+  document.getElementById("q1").addEventListener("click", () => {document.getElementById("answer1").classList.toggle("active");});
+  
+  document.getElementById("q2").addEventListener("click", () => {document.getElementById("answer2").classList.toggle("active");});
+</script>
+</html>
